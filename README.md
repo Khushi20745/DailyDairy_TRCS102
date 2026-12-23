@@ -22,7 +22,7 @@
 
 ## Live Project
 
-#Website - https://mountshastaretreat.net/
+#https://docs.google.com/spreadsheets/d/1MzpXSUMkYl51JEaZXkirgCWnwvaxaK80HBjj33RMlS0/edit?gid=1076777002#gid=1076777002
 
 During the training, I gained hands-on experience in website optimization, keyword research, content creation, SEO activities, and improving online visibility through practical work on a live business website.
 
